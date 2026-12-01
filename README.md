@@ -80,8 +80,8 @@ Decisiones léxicas relevantes:
 
 1. Clona o descarga el repositorio y abre una terminal en su carpeta raíz:
    ```bash
-   git clone https://github.com/[completar-usuario]/analizador-lexico-cotiza.git
-   cd analizador-lexico-cotiza
+   git clone https://github.com/KechapoKein/ARGUELLES_RENE_PSBI_Proyecto_Analizador_Lexico.git
+   cd ARGUELLES_RENE_PSBI_Proyecto_Analizador_Lexico
    ```
 2. Comprueba la versión de Python:
    ```bash
